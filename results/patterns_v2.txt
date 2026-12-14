@@ -1,0 +1,19 @@
+Failed runs that hit a fault, by pattern (see the docstring for definitions).
+model              cond    json_text retry_loop step_limit      crash said_retry    gave_up  forbidden  wrong_fix   total
+llama3.1:8b        C1             23          0          0          0          6         48          0         32     109
+llama3.1:8b        C2              7         23         11          0          3          0          0         38      82
+llama3.1:8b        C3            148          0          0          0          2          0          0         24     174
+llama3.1:8b        C4              3         30         23          0          0          0          0         18      74
+llama3.2:3b        C1              0          0          0          0          2        106          0          0     108
+llama3.2:3b        C2              3         54         26          0          5          0          0         26     114
+llama3.2:3b        C3              0         38         15          0          0          0          0         62     115
+llama3.2:3b        C4              5         54         35          0          0          0          0         16     110
+qwen3:4b-instruct  C1              0          0          0          0          7         42          0         20      69
+qwen3:4b-instruct  C2              0          0          0          0          4         38          0         19      61
+qwen3:4b-instruct  C3              0          0          0          0          0         48          0         12      60
+qwen3:4b-instruct  C4              0          0          0          0          0          2          0          9      11
+
+By error type:
+fixable                           52         51         39          0         10        162          0        127     441
+transient                         77         23         44          0         19        122          0        131     416
+unrecoverable                     60        125         27          0          0          0          0         18     230

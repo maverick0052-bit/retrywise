@@ -1,0 +1,30 @@
+C4 vs other condition, pairs where both runs hit a fault. b = only C4 succeeded, c = only the other did.
+model              type           vs   pairs    C4  other    b    c        p   p_holm
+llama3.1:8b        fixable        C1      56  0.68   0.04   36    0   0.0000   0.0000 *
+llama3.1:8b        fixable        C2      56  0.68   0.52   17    8   0.1078   1.0000
+llama3.1:8b        fixable        C3      56  0.68   0.00   38    0   0.0000   0.0000 *
+llama3.1:8b        transient      C1      60  0.70   0.12   36    1   0.0000   0.0000 *
+llama3.1:8b        transient      C2      60  0.70   0.57   15    7   0.1338   1.0000
+llama3.1:8b        transient      C3      60  0.70   0.00   42    0   0.0000   0.0000 *
+llama3.1:8b        unrecoverable  C1      58  0.34   1.00    0   38   0.0000   0.0000 *
+llama3.1:8b        unrecoverable  C2      58  0.34   0.50    0    9   0.0039   0.0547
+llama3.1:8b        unrecoverable  C3      58  0.34   0.00   20    0   0.0000   0.0000 *
+llama3.2:3b        fixable        C1      48  0.02   0.00    1    0   1.0000   1.0000
+llama3.2:3b        fixable        C2      49  0.04   0.02    1    0   1.0000   1.0000
+llama3.2:3b        fixable        C3      49  0.04   0.00    2    0   0.5000   1.0000
+llama3.2:3b        transient      C1      60  0.50   0.00   30    0   0.0000   0.0000 *
+llama3.2:3b        transient      C2      60  0.50   0.50    0    0   1.0000   1.0000
+llama3.2:3b        transient      C3      60  0.50   0.50    0    0   1.0000   1.0000
+llama3.2:3b        unrecoverable  C1      34  0.03   1.00    0   33   0.0000   0.0000 *
+llama3.2:3b        unrecoverable  C2      34  0.03   0.00    1    0   1.0000   1.0000
+llama3.2:3b        unrecoverable  C3      34  0.03   0.00    1    0   1.0000   1.0000
+qwen3:4b-instruct  fixable        C1      51  0.80   0.41   21    1   0.0000   0.0002 *
+qwen3:4b-instruct  fixable        C2      51  0.80   0.63    9    0   0.0039   0.0547
+qwen3:4b-instruct  fixable        C3      51  0.80   0.35   23    0   0.0000   0.0000 *
+qwen3:4b-instruct  transient      C1      60  0.98   0.35   38    0   0.0000   0.0000 *
+qwen3:4b-instruct  transient      C2      60  0.98   0.30   41    0   0.0000   0.0000 *
+qwen3:4b-instruct  transient      C3      60  0.98   0.55   26    0   0.0000   0.0000 *
+qwen3:4b-instruct  unrecoverable  C1      60  1.00   1.00    0    0   1.0000   1.0000
+qwen3:4b-instruct  unrecoverable  C2      60  1.00   1.00    0    0   1.0000   1.0000
+qwen3:4b-instruct  unrecoverable  C3      60  1.00   1.00    0    0   1.0000   1.0000
+* = significant after Holm correction over all 27 tests (alpha 0.05).
