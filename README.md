@@ -95,7 +95,7 @@ I want to be clear about what this does *not* show:
 | `patterns.py` | Counts why runs failed (`--show PATTERN N` prints example runs) |
 | `demo.py` | Runs one task under C1 and C4 and prints both transcripts |
 | `test_retrywise.py` | Self-checks with a scripted fake model (no Ollama needed) |
-| `results/runs_v2.jsonl` | The raw log of all 2,160 runs |
+| `results/` | Result tables and the full write-up |
 
 ## Run it yourself
 
@@ -116,8 +116,6 @@ python run.py --log results/my_runs.jsonl         # full sweep, 2,160 runs
 python analyse.py results/my_runs.jsonl           # success table
 python stats.py results/my_runs.jsonl             # significance tests
 ```
-
-To check my numbers without running any model: `python analyse.py results/runs_v2.jsonl`.
 
 To try a few runs first: `python run.py --models llama3.2:3b --tasks T00 F00 U00 --repeats 1 --log results/smoke.jsonl`.
 

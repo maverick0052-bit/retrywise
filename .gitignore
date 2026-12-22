@@ -5,3 +5,10 @@ venv/
 .env
 .vscode/
 .claude/
+
+# Local working notes
+CLAUDE.md
+HANDOFF.md
+MORNING.md
+DECISIONS.md
+SETUP.md
